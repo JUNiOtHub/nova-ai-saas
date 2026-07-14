@@ -1,0 +1,3 @@
+-- Canonical schema lives in supabase/migrations.
+-- Apply migrations with the Supabase CLI or paste the latest migration into
+-- the SQL editor for a new project.
